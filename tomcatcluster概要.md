@@ -3,10 +3,11 @@
  2.  使用
    *   使用的时候就是打包，放到tomcat的lib里面
    *   用法实例,修改tomcat的conf文件夹里面的context.xml
-    <Manager className="com.lm.b2c.tomcatcluster.redis.ClusterSessionManager"
+
+        `<Manager className="com.nxworker.tomcatcluster.ClusterSessionManager"
          host="127.0.0.1" 
          port="1234"
-         database="0"/>
+         database="0"/>`
 
  3.  自定义部分
 如果自己想定义存储的话，可以继承代码里面的SessionRepository接口，然后在ClusterSessionManager的initRepository方法里面做修改
